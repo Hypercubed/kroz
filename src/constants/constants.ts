@@ -1,3 +1,5 @@
+import { Games } from '../modules/games';
+
 export const DEBUG = import.meta.env.DEV;
 export const SHOW_STATS = false;
 export const SHOW_DEBUG_CONTROLS = DEBUG;
@@ -36,4 +38,4 @@ export const BLINK = false; // !REDUCED;
 
 export const FLOOR_CHAR = ' ';
 
-export const STARTING_GAME = 'procgen';
+export const STARTING_GAME = Games.CUSTOM;

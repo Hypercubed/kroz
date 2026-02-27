@@ -768,6 +768,62 @@ const Levels = [
       whipGenerator,
       ...mobGenerators
     ]
+  },
+  {
+    /**
+     * Proof of Concept Level
+     *
+     * Base: Simple BSP rooms
+     * Objective: Collect gems and find the stairs
+     * Difficulty: Easy - suitable for testing
+     *
+     * This level is designed to be:
+     * - Playable and winnable
+     * - Not too difficult
+     * - Have a clear objective (collect gems, reach stairs)
+     * - Include some enemies but remain accessible
+     */
+    layers: [
+      {
+        type: LayerType.BSP,
+        min_width: 6,
+        min_height: 4,
+        max_width: 12,
+        max_height: 8,
+        keys: 0
+      },
+      {
+        type: LayerType.Generator,
+        count: 1,
+        generator: (map, x, y) =>
+          map.set(x, y, tiles.createEntityOfType(Type.Player, x, y))
+      },
+      {
+        type: LayerType.Generator,
+        count: 1,
+        generator: (map, x, y) =>
+          map.set(x, y, tiles.createEntityOfType(Type.Stairs, x, y))
+      },
+      {
+        type: LayerType.Generator,
+        count: ({ depth }) => Math.max(3, 8 - depth),
+        generator: (map, x, y) =>
+          map.set(x, y, tiles.createEntityOfType(Type.Gem, x, y))
+      },
+      {
+        type: LayerType.Generator,
+        count: ({ depth }) => Math.max(1, 3 - Math.floor(depth / 5)),
+        generator: (map, x, y) =>
+          map.set(x, y, tiles.createEntityOfType(Type.Slow, x, y))
+      },
+      {
+        type: LayerType.Generator,
+        count: ({ depth }) =>
+          depth > 5 ? Math.max(0, Math.floor((depth - 5) / 10)) : 0,
+        generator: (map, x, y) =>
+          map.set(x, y, tiles.createEntityOfType(Type.Medium, x, y))
+      }
+    ]
   }
   // TODO: Doors and Tunnels, mobs and nuggets, statues
   // TODO: Gems and Mobs
