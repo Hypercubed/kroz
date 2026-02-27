@@ -8,6 +8,7 @@ import * as lost from '../data/lost/index.ts';
 import * as caverns from '../data/caverns/index.ts';
 import * as cruz from '../data/cruz/index.ts';
 import * as procgen from '../data/proc-gen/index.ts';
+import * as custom from '../data/custom/index.ts';
 
 import * as screen from './screen.ts';
 import * as display from './display.ts';
@@ -53,7 +54,8 @@ export const enum Games {
   LOST = 'lost',
   CAVERNS = 'caverns',
   CRUZ = 'cruz',
-  PROC_GEN = 'procgen'
+  PROC_GEN = 'procgen',
+  CUSTOM = 'custom'
 }
 
 export const games = {
@@ -64,7 +66,8 @@ export const games = {
   [Games.LOST]: lost,
   [Games.CAVERNS]: caverns,
   [Games.CRUZ]: cruz,
-  [Games.PROC_GEN]: procgen
+  [Games.PROC_GEN]: procgen,
+  [Games.CUSTOM]: custom
 } satisfies Record<string, Partial<Game>>;
 
 export async function loadGame(name: Games) {
