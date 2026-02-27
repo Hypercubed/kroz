@@ -1,0 +1,43 @@
+[PF]
+                                                               
+                                                               
+                     #######################                       
+                    #                     #                       
+                    #   #######   #######  #                       
+                    #   #     #   #     #  #                       
+                    #   #  $  #   #  *  #  #    #######            
+                    #   #  #  #   #  #  #  #    #     #            
+                    #   #######   #######  #    #  $  #            
+                    #                     #    #  #  #            
+          ###########    #######    #######    #######            
+          #         #    #     #    #     #                       
+          #   $*   #    #  *  #    #  $  #    #########         
+          #   #    #    #  #  #    #  #  #    #         #        
+          #        #    #######    #######    #   $ *   #        
+          ##########                         #   #     #        
+                                         #    #########        
+                     #####                #                     
+                    #     #      #####    #     #######           
+                    #  $  #      #   #    #     #     #           
+                    #  #  #      # K #    #     #  $  #           
+           #########  #######      #   #    #     #  #  #         
+           #                       #####    #     #######  #        
+           #   $  *   $  *   $  *                $  *   #        
+           #   #    #   #    #   #                #    #        
+           #                                     #     #        
+           ##########+##########################+########         
+                                                               
+                                                               
+                                                               
+[ST]
+##FlashEntity
+Welcome to THE FORGOTTEN ADVENTURES OF KROZ!
+
+You are in the Entry Chamber. Find the KEY (K) to unlock the door.
+Collect GEMS (*) and NUGGETS ($) for points.
+Avoid the SLOW mobs (S) - they move every 3 turns.
+Use WHIPS (W) to destroy enemies from a distance.
+
+Your quest: Find the KEY, open the door, reach the STAIRWAY (>)!
+
+Press any key to begin.

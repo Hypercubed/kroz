@@ -38,4 +38,4 @@ export const BLINK = false; // !REDUCED;
 
 export const FLOOR_CHAR = ' ';
 
-export const STARTING_GAME = Games.POC;
+export const STARTING_GAME = Games.CUSTOM;
